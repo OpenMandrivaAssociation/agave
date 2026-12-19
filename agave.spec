@@ -1,7 +1,7 @@
 Name:		agave
 Summary:	A GNOME tool to choose colors
 Version:	0.4.7
-Release:	7
+Release:	8
 Group:		Graphics
 License:	GPL
 URL:		https://home.gna.org/colorscheme/
@@ -30,8 +30,8 @@ A GNOME tool to choose colors.
 
 %prep
 %setup -q
-%patch0 -p1 -b .strfmt
-%patch1 -p0
+%patch 0 -p1 -b .strfmt
+%patch 1 -p0
 
 %build
 %configure2_5x
